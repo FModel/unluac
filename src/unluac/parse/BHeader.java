@@ -46,7 +46,7 @@ public class BHeader {
   public final LFunctionType function;
   public final CodeExtract extractor;
   public final TypeMap typemap;
-  public final OpcodeMap opmap;
+  public OpcodeMap opmap;
   
   public final LFunction main;
   
